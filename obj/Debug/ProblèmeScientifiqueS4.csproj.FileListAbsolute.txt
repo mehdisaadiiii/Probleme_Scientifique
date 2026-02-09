@@ -1,0 +1,6 @@
+/Users/mehdisaadi/Projects/ProblèmeScientifiqueS4/ProblèmeScientifiqueS4/bin/Debug/ProblèmeScientifiqueS4.exe
+/Users/mehdisaadi/Projects/ProblèmeScientifiqueS4/ProblèmeScientifiqueS4/bin/Debug/ProblèmeScientifiqueS4.pdb
+/Users/mehdisaadi/Projects/ProblèmeScientifiqueS4/ProblèmeScientifiqueS4/obj/Debug/ProblèmeScientifiqueS4.csproj.AssemblyReference.cache
+/Users/mehdisaadi/Projects/ProblèmeScientifiqueS4/ProblèmeScientifiqueS4/obj/Debug/ProblèmeScientifiqueS4.csproj.CoreCompileInputs.cache
+/Users/mehdisaadi/Projects/ProblèmeScientifiqueS4/ProblèmeScientifiqueS4/obj/Debug/ProblèmeScientifiqueS4.exe
+/Users/mehdisaadi/Projects/ProblèmeScientifiqueS4/ProblèmeScientifiqueS4/obj/Debug/ProblèmeScientifiqueS4.pdb
